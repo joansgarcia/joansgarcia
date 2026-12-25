@@ -1,9 +1,12 @@
-<script>
-    import Button from "#lib/components/button.svelte";
-    import { m } from "#lib/paraglide/messages.js";
+<script lang="ts">
+	import { AboutSection, ProjectsSection } from '#lib';
 </script>
 
-<h1>{m.home_title()}</h1>
-<p>{m.home_docs_before()} <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> {m.home_docs_after()}</p>
+<svelte:head>
+	<title>Joan Garcia</title>
+</svelte:head>
 
-<Button>{m.home_action()}</Button>
+<div class="flex flex-col gap-section">
+	<AboutSection />
+	<ProjectsSection />
+</div>

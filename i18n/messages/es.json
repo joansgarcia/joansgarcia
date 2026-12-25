@@ -1,9 +1,5 @@
 {
 	"$schema": "https://inlang.com/schema/inlang-message-format",
-	"home_title": "Te damos la bienvenida a SvelteKit",
-	"home_docs_before": "Visita",
-	"home_docs_after": "para leer la documentación",
-	"home_action": "Haz clic",
 	"nav_home": "inicio",
 	"nav_social": "Redes sociales",
 	"nav_language": "Idioma",
@@ -11,5 +7,20 @@
 	"theme_light": "Claro",
 	"theme_dark": "Oscuro",
 	"theme_system": "Sistema",
-	"social_email": "Correo electrónico"
+	"social_email": "Correo electrónico",
+	"about_title": "Sobre mí",
+	"about_intro": "Soy",
+	"about_role": ", desarrollador de software de",
+	"about_location": "Colombia",
+	"about_experience": ", con más de 3 años de experiencia.",
+	"about_passion_before": "Me apasiona crear",
+	"about_passion": "software de código abierto",
+	"about_passion_after": ", cuidar la experiencia de desarrollo y construir aplicaciones claras, útiles y bien hechas.",
+	"projects_title": "Proyectos",
+	"projects_more": "Más",
+	"projects_more_label": "Más proyectos en GitHub",
+	"project_github": "{name} en GitHub",
+	"status_updated": "Actualizado",
+	"status_wip": "WIP",
+	"project_trace": "Motor self-hosted de seguimiento de errores en un solo binario: captura, agrupa y diagnostica en tiempo real."
 }
