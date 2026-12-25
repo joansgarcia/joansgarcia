@@ -129,7 +129,7 @@ spacing:
 
 ## Elevation & Depth
 
-No soft ambient drop shadows, blur, or glassmorphism. Depth is communicated strictly through tonal surface steps (`surface` -> `surface-container`) paired with crisp `1px` hairline borders (`outline`). On hover, interactive cards and buttons snap with a hard offset shadow (`4px 4px 0px #DA291C` in dark mode, `4px 4px 0px #111111` in light mode) and a border shift to `#DA291C`.
+No soft ambient drop shadows, blur, or glassmorphism. Depth is communicated strictly through tonal surface steps (`surface` -> `surface-container`) paired with crisp `1px` hairline borders (`outline`). On hover, interactive cards and buttons snap with a hard offset shadow (`4px 4px 0px #DA291C` in dark mode, `4px 4px 0px #111111` in light mode) and a border shift to `#DA291C`. The exception is `button-primary` in dark mode, whose shadow uses `dark.on-surface` (`#F4F4F5`) so it stays distinct from the red fill.
 
 ## Shapes
 
