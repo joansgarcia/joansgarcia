@@ -4,16 +4,17 @@
 
 	const baseClass = [
 		'rounded-sm no-underline transition motion-reduce:transition-none [&_svg]:size-4 [&_svg]:shrink-0',
-		'focus-visible:outline-offset-2',
-		'hover:not-data-disabled:not-data-pending:-translate-0.5',
-		'hover:not-data-disabled:not-data-pending:border-red-accent',
-		'hover:not-data-disabled:not-data-pending:shadow-offset'
+		'focus-visible:outline-offset-2'
 	];
 
 	const variantClasses = {
-		primary: 'h-auto border-primary bg-primary p-3 font-mono text-mono-md text-on-primary dark:shadow-on-surface',
-		icon: 'size-10 border-outline bg-surface-container p-0 text-on-surface-container',
-		'with-icon': 'h-auto gap-2 border-outline bg-surface-container p-3 font-mono text-mono-md text-on-surface-container'
+		primary: [
+			'h-auto border-primary bg-primary p-3 font-mono text-mono-md text-on-primary',
+			'dark:hover:not-data-disabled:not-data-pending:bg-primary/80',
+			'light:hover:not-data-disabled:not-data-pending:bg-primary-hover'
+		],
+		icon: 'size-10 border-outline bg-surface-container p-0 text-interactive',
+		'with-icon': 'h-auto gap-2 border-outline bg-surface-container p-3 font-mono text-mono-md text-interactive'
 	};
 
 	type Props = ComponentProps<typeof Button> &

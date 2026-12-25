@@ -22,9 +22,8 @@
 	} from '@ui-sdk/svelte/select';
 
 	const triggerBaseClass = [
-		'rounded-sm border-outline bg-surface-container text-on-surface-container',
-		'transition motion-reduce:transition-none focus-visible:outline-offset-2',
-		'hover:not-data-disabled:-translate-0.5 hover:not-data-disabled:border-red-accent hover:not-data-disabled:shadow-offset'
+		'rounded-sm border-outline bg-surface-container text-interactive',
+		'transition motion-reduce:transition-none focus-visible:outline-offset-2'
 	];
 
 	const triggerVariantClasses = {

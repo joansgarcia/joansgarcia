@@ -21,7 +21,7 @@
 			aria-label="{code}, {name}"
 			aria-pressed={locale === getLocale()}
 			onclick={() => setLocale(locale)}
-			class="flex cursor-pointer items-center rounded-sm px-2 font-mono text-mono-sm text-on-surface-variant transition not-aria-pressed:hover:bg-surface-container-high not-aria-pressed:hover:text-on-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary aria-pressed:bg-primary aria-pressed:text-on-primary motion-reduce:transition-none"
+			class="flex cursor-pointer items-center rounded-sm px-2 font-mono text-mono-sm transition not-aria-pressed:text-interactive focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary aria-pressed:bg-primary aria-pressed:text-on-primary motion-reduce:transition-none"
 		>
 			{code}
 		</button>

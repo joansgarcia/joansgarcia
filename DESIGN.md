@@ -6,13 +6,13 @@ description: "Minimalist developer portfolio design system fusing restrained Neo
 
 ## Overview
 
-This is the design system of the joansgarcia project: a disciplined, high-contrast visual language for a minimalist developer portfolio. It pairs a single-column editorial rhythm with restrained Neon-Brutalism: razor-crisp 1px–2px hairline borders, sharp squared corners, monospace metadata, and hard offset hover shadows anchored by a single primary red (`#DA291C`). Dark mode (`#0B0B0C`) is the default experience, with a full light-mode counterpart (`#F7F7F8`) toggled instantaneously.
+This is the design system of the joansgarcia project: a disciplined, high-contrast visual language for a minimalist developer portfolio. It pairs a single-column editorial rhythm with restrained Neon-Brutalism: razor-crisp 1px–2px hairline borders, sharp squared corners, and monospace metadata, anchored by a single primary red (`#DA291C`). The structure is brutalist; the interaction is quiet, with hover expressed only through opacity. Dark mode (`#0B0B0C`) is the default experience, with a full light-mode counterpart (`#F7F7F8`) toggled instantaneously.
 
 ## Colors
 
 The palette is anchored by deep neutral canvases rather than pure black, letting crisp borders and `#DA291C` accents carry visual weight without halation.
 
-- **Primary Red (`#DA291C`):** Used for primary accents, timeline markers, active hover borders, hard offset shadows, and key inline underlines.
+- **Primary Red (`#DA291C`):** Used for primary accents, timeline markers, and key inline underlines.
 - **Red Glow (`#FF3B2F`):** Used exclusively for hover states on red interactive text and links in dark mode. Light mode uses `light.primary-hover` (`#B91C1C`) instead.
 - **Brutalist Yellow (`#FFE600`):** Used sparingly only for high-priority status tags (`updated`).
 
@@ -129,7 +129,7 @@ spacing:
 
 ## Elevation & Depth
 
-No soft ambient drop shadows, blur, or glassmorphism. Depth is communicated strictly through tonal surface steps (`surface` -> `surface-container`) paired with crisp `1px` hairline borders (`outline`). On hover, interactive cards and buttons snap with a hard offset shadow (`4px 4px 0px #DA291C` in dark mode, `4px 4px 0px #111111` in light mode) and a border shift to `#DA291C`. The exception is `button-primary` in dark mode, whose shadow uses `dark.on-surface` (`#F4F4F5`) so it stays distinct from the red fill.
+No shadows of any kind, blur, or glassmorphism. Depth is communicated strictly through tonal surface steps (`surface` -> `surface-container`) paired with crisp `1px` hairline borders (`outline`). Depth never changes on hover: surfaces and borders stay exactly where they are.
 
 ## Shapes
 
@@ -146,7 +146,11 @@ rounded:
 
 ## Motion & Micro-interaction
 
-Interactions are immediate and mechanical: instant snaps and micro-offsets (`-2px` translate on hover) with zero heavy animations or looping effects. Respects `prefers-reduced-motion`.
+Interactions are minimal and functional: elements react through opacity, never through movement, shadows, or border changes. Transitions are short, with zero heavy animations or looping effects. Respects `prefers-reduced-motion`.
+
+- **Neutral controls** (icon buttons, buttons with icon, selects, locale switch, header links, clickable cards and chips): text and icons rest at `70%` opacity of `on-surface` and reach `100%` on hover, on keyboard focus, and while their popup is open. The background and border don't change.
+- **`button-primary`:** the label stays at `100%`. In dark mode the red fill drops to `80%` on hover. In light mode it moves to `light.primary-hover`, because a translucent red over a light surface would drop the white label below 4.5:1.
+- **Selected and disabled** controls don't react to hover.
 
 ```yaml
 motion:
@@ -162,10 +166,10 @@ Copy is direct, concise, and technical—written in plain developer language wit
 
 ## Components
 
-Tokens below describe the default dark theme. In light mode, swap each `colors.dark.*` reference for its `colors.light.*` counterpart. Borders, hover shadows, and the `-2px` translate follow **Elevation & Depth** and **Motion & Micro-interaction**.
+Tokens below describe the default dark theme. In light mode, swap each `colors.dark.*` reference for its `colors.light.*` counterpart. Borders follow **Elevation & Depth**, and hover states follow **Motion & Micro-interaction**.
 
 - **Buttons:** `button-primary` is the solid red action. `button-icon` is a square, icon-only control for utilities such as the theme toggle, and needs an accessible label. `button-with-icon` pairs a leading icon with a label.
-- **Cards:** `card-elevated` is a static container. `card-interactive` is fully clickable and takes the hover border and hard offset shadow. `card-action` contains its own buttons or links, so only those controls react to hover.
+- **Cards:** `card-elevated` is a static container. `card-interactive` is fully clickable, and its content goes from `70%` to `100%` opacity on hover. `card-action` contains its own buttons or links, so only those controls react to hover.
 - **Chips:** `chip-action` is clickable, `chip-with-icon` adds a leading icon to a stack label, and `chip-status` is the yellow `updated` tag.
 
 ```yaml
@@ -224,12 +228,14 @@ components:
 
 ## Do's and Don'ts
 
-- Do reserve red for accents, primary actions, and hover feedback. Neutral surfaces carry the layout.
+- Do reserve red for accents and primary actions. Neutral surfaces carry the layout.
+- Do express hover through opacity only.
 - Do use `1px` borders and tonal steps to separate surfaces.
 - Do set dates, versions, and stack labels in Geist Mono with `tabular-nums`.
 - Do keep normal text at WCAG AA contrast (4.5:1) in both themes.
 - Don't set small text in `#DA291C` on dark surfaces, where it falls below 4.5:1. Use `dark.on-primary-tint`, or neutral text with a red underline.
-- Don't use soft shadows, blur, gradients, or glassmorphism.
+- Don't move, lift, or recolor the border of an element on hover.
+- Don't use shadows (soft or hard offset), blur, gradients, or glassmorphism.
 - Don't use yellow for anything other than `updated` status tags.
 - Don't add looping or decorative animation.
 - Don't hardcode UI strings in one language. Every string needs `ES`, `EN`, and `PT`.

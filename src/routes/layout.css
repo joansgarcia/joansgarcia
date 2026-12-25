@@ -40,6 +40,21 @@
 	}
 }
 
+@utility text-interactive {
+	color: --alpha(var(--color-on-surface) / 70%);
+
+	&:focus-visible,
+	&[aria-expanded='true'] {
+		color: var(--color-on-surface);
+	}
+
+	@media (hover: hover) {
+		&:hover:not([data-disabled], [data-pending]) {
+			color: var(--color-on-surface);
+		}
+	}
+}
+
 @theme static {	
 	--color-red-accent: #da291c;
 	--color-on-red-accent: #ffffff;
@@ -113,8 +128,6 @@
 	--radius-sm: 2px;
 	--radius-md: 6px;
 
-	--shadow-offset: 4px 4px 0px var(--offset-shadow-color);
-
 	--ease-snap: cubic-bezier(0.2, 0, 0, 1);
 	--transition-duration-snap: 100ms;
 	--default-transition-duration: 100ms;
@@ -123,7 +136,6 @@
 
 :root {
 	color-scheme: dark;
-	--offset-shadow-color: light-dark(#111111, #da291c);
 	
 	--ui-background: var(--color-surface);
 	--ui-foreground: var(--color-on-surface);
