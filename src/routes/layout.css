@@ -18,8 +18,27 @@
 	font-display: swap;
 }
 
-@custom-variant dark (&:where(:not([data-color-scheme='light'], [data-color-scheme='light'] *)));
-@custom-variant light (&:where([data-color-scheme='light'], [data-color-scheme='light'] *));
+@custom-variant dark {
+	&:where(:not([data-color-scheme='light'], [data-color-scheme='light'] *, [data-color-scheme='system'], [data-color-scheme='system'] *)) {
+		@slot;
+	}
+	@media (prefers-color-scheme: dark) {
+		&:where([data-color-scheme='system'], [data-color-scheme='system'] *) {
+			@slot;
+		}
+	}
+}
+
+@custom-variant light {
+	&:where([data-color-scheme='light'], [data-color-scheme='light'] *) {
+		@slot;
+	}
+	@media (prefers-color-scheme: light) {
+		&:where([data-color-scheme='system'], [data-color-scheme='system'] *) {
+			@slot;
+		}
+	}
+}
 
 @theme static {	
 	--color-red-accent: #da291c;
@@ -28,20 +47,20 @@
 	--color-brutalist-yellow: #ffe600;
 	--color-on-brutalist-yellow: #111111;
 
-	--color-surface: #0b0b0c;
-	--color-on-surface: #f4f4f5;
-	--color-surface-container: #121215;
-	--color-on-surface-container: #f4f4f5;
-	--color-surface-container-high: #1a1a1f;
-	--color-on-surface-container-high: #ffffff;
-	--color-on-surface-variant: #a1a1aa;
-	--color-outline: #26262b;
-	--color-outline-strong: #da291c;
+	--color-surface: light-dark(#f7f7f8, #0b0b0c);
+	--color-on-surface: light-dark(#0b0b0c, #f4f4f5);
+	--color-surface-container: light-dark(#ffffff, #121215);
+	--color-on-surface-container: light-dark(#0b0b0c, #f4f4f5);
+	--color-surface-container-high: light-dark(#efeff2, #1a1a1f);
+	--color-on-surface-container-high: light-dark(#0b0b0c, #ffffff);
+	--color-on-surface-variant: light-dark(#3f3f46, #a1a1aa);
+	--color-outline: light-dark(#d4d4d8, #26262b);
+	--color-outline-strong: light-dark(#0b0b0c, #da291c);
 	--color-primary: #da291c;
-	--color-primary-hover: #ff3b2f;
+	--color-primary-hover: light-dark(#b91c1c, #ff3b2f);
 	--color-on-primary: #ffffff;
-	--color-primary-tint: #2b1211;
-	--color-on-primary-tint: #ff8a80;
+	--color-primary-tint: light-dark(#fce8e6, #2b1211);
+	--color-on-primary-tint: light-dark(#9e1b11, #ff8a80);
 	
 	--font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
 	--font-mono: 'Geist Mono', ui-monospace, monospace;
@@ -104,7 +123,7 @@
 
 :root {
 	color-scheme: dark;
-	--offset-shadow-color: #da291c;
+	--offset-shadow-color: light-dark(#111111, #da291c);
 	
 	--ui-background: var(--color-surface);
 	--ui-foreground: var(--color-on-surface);
@@ -129,20 +148,10 @@
 
 :root[data-color-scheme='light'] {
 	color-scheme: light;
-	--offset-shadow-color: #111111;
+}
 
-	--color-surface: #f7f7f8;
-	--color-on-surface: #0b0b0c;
-	--color-surface-container: #ffffff;
-	--color-on-surface-container: #0b0b0c;
-	--color-surface-container-high: #efeff2;
-	--color-on-surface-container-high: #0b0b0c;
-	--color-on-surface-variant: #3f3f46;
-	--color-outline: #d4d4d8;
-	--color-outline-strong: #0b0b0c;
-	--color-primary-hover: #b91c1c;
-	--color-primary-tint: #fce8e6;
-	--color-on-primary-tint: #9e1b11;
+:root[data-color-scheme='system'] {
+	color-scheme: light dark;
 }
 
 @layer base {

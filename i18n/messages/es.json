@@ -3,5 +3,9 @@
 	"home_title": "Te damos la bienvenida a SvelteKit",
 	"home_docs_before": "Visita",
 	"home_docs_after": "para leer la documentación",
-	"home_action": "Haz clic"
+	"home_action": "Haz clic",
+	"nav_theme": "Tema",
+	"theme_light": "Claro",
+	"theme_dark": "Oscuro",
+	"theme_system": "Sistema"
 }
