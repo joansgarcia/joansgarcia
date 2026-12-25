@@ -3,8 +3,8 @@ import { defineConfig } from '@x18n/core';
 const messagesImport = "import { m } from '#lib/paraglide/messages.js'";
 
 export default defineConfig({
-	sourceLocale: 'en',
-	locales: ['en', 'es'],
+	sourceLocale: 'es',
+	locales: ['es', 'en', 'pt-BR'],
 	presets: ['paraglide'],
 	resources: [{ pattern: 'i18n/messages/{locale}.json' }],
 	ignoreKeys: ['$schema'],

@@ -158,7 +158,7 @@ motion:
 
 ## Voice & Content Strategy
 
-Copy is direct, concise, and technical—written in plain developer language with zero marketing fluff. Dates, version tags, and stack labels use monospace formatting (`Geist Mono`) and `tabular-nums`. All UI strings support instant `ES` (default), `EN`, and `FR` locale switching.
+Copy is direct, concise, and technical—written in plain developer language with zero marketing fluff. Dates, version tags, and stack labels use monospace formatting (`Geist Mono`) and `tabular-nums`. All UI strings support instant `ES` (default), `EN`, and `PT` (`pt-BR`) locale switching.
 
 ## Components
 
@@ -232,4 +232,4 @@ components:
 - Don't use soft shadows, blur, gradients, or glassmorphism.
 - Don't use yellow for anything other than `updated` status tags.
 - Don't add looping or decorative animation.
-- Don't hardcode UI strings in one language. Every string needs `ES`, `EN`, and `FR`.
+- Don't hardcode UI strings in one language. Every string needs `ES`, `EN`, and `PT`.
