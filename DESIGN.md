@@ -1,6 +1,6 @@
 ---
 version: alpha
-name: "joansgarcia Design System"
+name: "Joan Garcia Design System"
 description: "Minimalist developer portfolio design system fusing restrained Neon-Brutalism with a single red accent (#DA291C) and high-contrast dark/light surfaces."
 ---
 
