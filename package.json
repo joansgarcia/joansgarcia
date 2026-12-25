@@ -37,5 +37,9 @@
 			"version": "^24.15.0",
 			"onFail": "download"
 		}
+	},
+	"dependencies": {
+		"@ui-sdk/core": "0.1.0-beta.26",
+		"@ui-sdk/svelte": "0.1.0-beta.26"
 	}
 }
