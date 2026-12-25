@@ -56,54 +56,54 @@ colors:
 
 ## Typography
 
-**Inter** handles all display headings and body prose for clean scannability, while **JetBrains Mono** renders handles, dates, tech-stack chips, status tags, and metadata labels.
+**Geist Sans** (CSS family `Geist`) handles all display headings and body prose for clean scannability, while **Geist Mono** renders handles, dates, tech-stack chips, status tags, and metadata labels. No other typefaces are used.
 
 ```yaml
 typography:
   headline-lg:
-    fontFamily: "Inter"
+    fontFamily: "Geist"
     fontSize: 28px
     fontWeight: 700
     lineHeight: 36px
     letterSpacing: -0.5px
   headline-md:
-    fontFamily: "Inter"
+    fontFamily: "Geist"
     fontSize: 20px
     fontWeight: 600
     lineHeight: 28px
     letterSpacing: -0.25px
   title-md:
-    fontFamily: "Inter"
+    fontFamily: "Geist"
     fontSize: 16px
     fontWeight: 600
     lineHeight: 24px
     letterSpacing: -0.1px
   body-lg:
-    fontFamily: "Inter"
+    fontFamily: "Geist"
     fontSize: 17px
     fontWeight: 400
     lineHeight: 28px
     letterSpacing: 0px
   body-md:
-    fontFamily: "Inter"
+    fontFamily: "Geist"
     fontSize: 14px
     fontWeight: 400
     lineHeight: 22px
     letterSpacing: 0px
   mono-md:
-    fontFamily: "JetBrains Mono"
+    fontFamily: "Geist Mono"
     fontSize: 13px
     fontWeight: 500
     lineHeight: 20px
     letterSpacing: 0px
   mono-sm:
-    fontFamily: "JetBrains Mono"
+    fontFamily: "Geist Mono"
     fontSize: 12px
     fontWeight: 500
     lineHeight: 16px
     letterSpacing: 0.2px
   mono-xs:
-    fontFamily: "JetBrains Mono"
+    fontFamily: "Geist Mono"
     fontSize: 12px
     fontWeight: 600
     lineHeight: 14px
@@ -158,7 +158,7 @@ motion:
 
 ## Voice & Content Strategy
 
-Copy is direct, concise, and technical—written in plain developer language with zero marketing fluff. Dates, version tags, and stack labels use monospace formatting (`JetBrains Mono`) and `tabular-nums`. All UI strings support instant `ES` (default), `EN`, and `FR` locale switching.
+Copy is direct, concise, and technical—written in plain developer language with zero marketing fluff. Dates, version tags, and stack labels use monospace formatting (`Geist Mono`) and `tabular-nums`. All UI strings support instant `ES` (default), `EN`, and `FR` locale switching.
 
 ## Components
 
@@ -226,7 +226,7 @@ components:
 
 - Do reserve red for accents, primary actions, and hover feedback. Neutral surfaces carry the layout.
 - Do use `1px` borders and tonal steps to separate surfaces.
-- Do set dates, versions, and stack labels in JetBrains Mono with `tabular-nums`.
+- Do set dates, versions, and stack labels in Geist Mono with `tabular-nums`.
 - Do keep normal text at WCAG AA contrast (4.5:1) in both themes.
 - Don't set small text in `#DA291C` on dark surfaces, where it falls below 4.5:1. Use `dark.on-primary-tint`, or neutral text with a red underline.
 - Don't use soft shadows, blur, gradients, or glassmorphism.
