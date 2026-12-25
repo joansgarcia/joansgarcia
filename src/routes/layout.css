@@ -18,7 +18,139 @@
 	font-display: swap;
 }
 
-@theme {
+@custom-variant dark (&:where(:not([data-color-scheme='light'], [data-color-scheme='light'] *)));
+@custom-variant light (&:where([data-color-scheme='light'], [data-color-scheme='light'] *));
+
+@theme static {	
+	--color-red-accent: #da291c;
+	--color-on-red-accent: #ffffff;
+	--color-red-glow: #ff3b2f;
+	--color-brutalist-yellow: #ffe600;
+	--color-on-brutalist-yellow: #111111;
+
+	--color-surface: #0b0b0c;
+	--color-on-surface: #f4f4f5;
+	--color-surface-container: #121215;
+	--color-on-surface-container: #f4f4f5;
+	--color-surface-container-high: #1a1a1f;
+	--color-on-surface-container-high: #ffffff;
+	--color-on-surface-variant: #a1a1aa;
+	--color-outline: #26262b;
+	--color-outline-strong: #da291c;
+	--color-primary: #da291c;
+	--color-primary-hover: #ff3b2f;
+	--color-on-primary: #ffffff;
+	--color-primary-tint: #2b1211;
+	--color-on-primary-tint: #ff8a80;
+	
 	--font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
 	--font-mono: 'Geist Mono', ui-monospace, monospace;
+
+	--text-headline-lg: 1.75rem;
+	--text-headline-lg--line-height: 2.25rem;
+	--text-headline-lg--letter-spacing: -0.5px;
+	--text-headline-lg--font-weight: 700;
+
+	--text-headline-md: 1.25rem;
+	--text-headline-md--line-height: 1.75rem;
+	--text-headline-md--letter-spacing: -0.25px;
+	--text-headline-md--font-weight: 600;
+
+	--text-title-md: 1rem;
+	--text-title-md--line-height: 1.5rem;
+	--text-title-md--letter-spacing: -0.1px;
+	--text-title-md--font-weight: 600;
+
+	--text-body-lg: 1.0625rem;
+	--text-body-lg--line-height: 1.75rem;
+	--text-body-lg--letter-spacing: 0px;
+	--text-body-lg--font-weight: 400;
+
+	--text-body-md: 0.875rem;
+	--text-body-md--line-height: 1.375rem;
+	--text-body-md--letter-spacing: 0px;
+	--text-body-md--font-weight: 400;
+	
+	--text-mono-md: 0.8125rem;
+	--text-mono-md--line-height: 1.25rem;
+	--text-mono-md--letter-spacing: 0px;
+	--text-mono-md--font-weight: 500;
+
+	--text-mono-sm: 0.75rem;
+	--text-mono-sm--line-height: 1rem;
+	--text-mono-sm--letter-spacing: 0.2px;
+	--text-mono-sm--font-weight: 500;
+
+	--text-mono-xs: 0.75rem;
+	--text-mono-xs--line-height: 0.875rem;
+	--text-mono-xs--letter-spacing: 0.5px;
+	--text-mono-xs--font-weight: 600;
+	
+	--spacing: 4px;
+	--spacing-section: 48px;
+	--spacing-page-x: 24px;
+
+	--radius: 4px;
+	--radius-sm: 2px;
+	--radius-md: 6px;
+
+	--shadow-offset: 4px 4px 0px var(--offset-shadow-color);
+
+	--ease-snap: cubic-bezier(0.2, 0, 0, 1);
+	--transition-duration-snap: 100ms;
+	--default-transition-duration: 100ms;
+	--default-transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+:root {
+	color-scheme: dark;
+	--offset-shadow-color: #da291c;
+	
+	--ui-background: var(--color-surface);
+	--ui-foreground: var(--color-on-surface);
+	--ui-muted: var(--color-surface-container-high);
+	--ui-muted-foreground: var(--color-on-surface-variant);
+	--ui-border: var(--color-outline);
+	--ui-input: var(--color-on-surface-variant);
+	--ui-primary: var(--color-primary);
+	--ui-primary-foreground: var(--color-on-primary);
+	--ui-destructive: var(--color-on-primary-tint);
+	--ui-ring: var(--color-primary);
+	--ui-ring-border: var(--color-primary);
+	--ui-overlay: rgb(11 11 12 / 0.8);
+	--ui-shadow: 0 0 #0000;
+	--ui-radius: 2px;
+	--ui-spacing: 4px;
+	--ui-font-size: 0.875rem;
+	--ui-line-height: calc(22 / 14);
+	--ui-font-sans: var(--font-sans);
+	--ui-font-mono: var(--font-mono);
+}
+
+:root[data-color-scheme='light'] {
+	color-scheme: light;
+	--offset-shadow-color: #111111;
+
+	--color-surface: #f7f7f8;
+	--color-on-surface: #0b0b0c;
+	--color-surface-container: #ffffff;
+	--color-on-surface-container: #0b0b0c;
+	--color-surface-container-high: #efeff2;
+	--color-on-surface-container-high: #0b0b0c;
+	--color-on-surface-variant: #3f3f46;
+	--color-outline: #d4d4d8;
+	--color-outline-strong: #0b0b0c;
+	--color-primary-hover: #b91c1c;
+	--color-primary-tint: #fce8e6;
+	--color-on-primary-tint: #9e1b11;
+}
+
+@layer base {
+	body {
+		background-color: var(--color-surface);
+		color: var(--color-on-surface);
+		font-family: var(--font-sans);
+		font-size: var(--text-body-md);
+		line-height: var(--text-body-md--line-height);
+	}
 }
