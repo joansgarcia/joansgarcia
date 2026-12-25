@@ -1,9 +1,5 @@
 {
 	"$schema": "https://inlang.com/schema/inlang-message-format",
-	"home_title": "Welcome to SvelteKit",
-	"home_docs_before": "Visit",
-	"home_docs_after": "to read the documentation",
-	"home_action": "Click me",
 	"nav_home": "home",
 	"nav_social": "Social links",
 	"nav_language": "Language",
@@ -11,5 +7,20 @@
 	"theme_light": "Light",
 	"theme_dark": "Dark",
 	"theme_system": "System",
-	"social_email": "Email"
+	"social_email": "Email",
+	"about_title": "About me",
+	"about_intro": "I'm",
+	"about_role": ", a software developer from",
+	"about_location": "Colombia",
+	"about_experience": ", with more than 3 years of experience.",
+	"about_passion_before": "I'm passionate about creating",
+	"about_passion": "open source software",
+	"about_passion_after": ", caring for the developer experience and building clear, useful, well-made applications.",
+	"projects_title": "Projects",
+	"projects_more": "More",
+	"projects_more_label": "More projects on GitHub",
+	"project_github": "{name} on GitHub",
+	"status_updated": "Updated",
+	"status_wip": "WIP",
+	"project_trace": "Self-hosted, single-binary error-tracking engine for real-time capture, grouping and diagnostics."
 }

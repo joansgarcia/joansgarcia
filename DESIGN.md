@@ -170,7 +170,7 @@ Tokens below describe the default dark theme. In light mode, swap each `colors.d
 
 - **Buttons:** `button-primary` is the solid red action. `button-icon` is a square, icon-only control for utilities such as the theme toggle, and needs an accessible label. `button-with-icon` pairs a leading icon with a label.
 - **Cards:** `card-elevated` is a static container. `card-interactive` is fully clickable, and its content goes from `70%` to `100%` opacity on hover. `card-action` contains its own buttons or links, so only those controls react to hover.
-- **Chips:** `chip-action` is clickable, `chip-with-icon` adds a leading icon to a stack label, and `chip-status` is the yellow `updated` tag.
+- **Chips:** `chip-stack` is a static stack label. `chip-action` is clickable, `chip-with-icon` adds a leading icon to a stack label, and `chip-status` is the yellow `updated` tag. `chip-wip` is the red-tinted tag for work in progress, with a `primary` border.
 
 ```yaml
 components:
@@ -206,6 +206,12 @@ components:
     textColor: "{colors.dark.on-surface-container}"
     rounded: "{rounded.DEFAULT}"
     padding: "{spacing.lg}"
+  chip-stack:
+    backgroundColor: "{colors.dark.surface-container-high}"
+    textColor: "{colors.dark.on-surface-variant}"
+    typography: "{typography.mono-sm}"
+    rounded: "{rounded.sm}"
+    padding: "{spacing.xs}"
   chip-action:
     backgroundColor: "{colors.dark.surface-container-high}"
     textColor: "{colors.dark.on-surface-container-high}"
@@ -216,6 +222,12 @@ components:
     backgroundColor: "{colors.dark.surface-container-high}"
     textColor: "{colors.dark.on-surface-variant}"
     typography: "{typography.mono-sm}"
+    rounded: "{rounded.sm}"
+    padding: "{spacing.xs}"
+  chip-wip:
+    backgroundColor: "{colors.dark.primary-tint}"
+    textColor: "{colors.dark.on-primary-tint}"
+    typography: "{typography.mono-xs}"
     rounded: "{rounded.sm}"
     padding: "{spacing.xs}"
   chip-status:

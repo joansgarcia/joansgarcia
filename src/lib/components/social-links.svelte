@@ -6,7 +6,11 @@
 	import { m } from '#lib/paraglide/messages.js';
 
 	const links = [
-		{ href: 'https://www.linkedin.com/in/joansgarcia/', label: 'LinkedIn', icon: Linkedin },
+		{
+			href: 'https://www.linkedin.com/in/joansgarcia/',
+			label: 'LinkedIn',
+			icon: Linkedin
+		},
 		{ href: 'https://x.com/__joansgarcia', label: 'X', icon: X },
 		{ href: 'https://github.com/joansgarcia', label: 'GitHub', icon: Github }
 	];

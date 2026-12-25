@@ -1,0 +1,24 @@
+{
+	"$schema": "./node_modules/oxlint/configuration_schema.json",
+	"plugins": ["eslint", "typescript", "unicorn", "oxc", "import"],
+	"categories": {
+		"correctness": "error",
+		"suspicious": "warn"
+	},
+	"rules": {
+		"import/no-unassigned-import": "off",
+		"unicorn/require-module-specifiers": "off"
+	},
+	"env": {
+		"builtin": true,
+		"browser": true,
+		"node": true
+	},
+	"ignorePatterns": [
+		".svelte-kit/**",
+		"build/**",
+		"src/lib/paraglide/**",
+		"static/**",
+		".claude/**"
+	]
+}

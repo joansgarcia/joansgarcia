@@ -37,7 +37,10 @@
 		value: Value;
 		onValueChange: (value: Value) => void;
 		class?: string;
-	} & ({ variant?: 'default'; trigger?: Snippet } | { variant: 'icon'; trigger: Snippet });
+	} & (
+		| { variant?: 'default'; trigger?: Snippet }
+		| { variant: 'icon'; trigger: Snippet }
+	);
 
 	let {
 		'aria-label': ariaLabel,
@@ -49,7 +52,9 @@
 		trigger
 	}: Props = $props();
 
-	const items = $derived(options.map(({ value, label }) => ({ value, label })));
+	const items = $derived(
+		options.map((option) => ({ value: option.value, label: option.label }))
+	);
 
 	function handleValueChange(next: string | null) {
 		const option = options.find((candidate) => candidate.value === next);
@@ -71,10 +76,17 @@
 	<SelectContent
 		align="end"
 		sideOffset={8}
-		class="rounded-sm border-outline bg-surface-container font-mono text-mono-md text-on-surface-container"
+		class={[
+			'rounded-sm border-outline bg-surface-container',
+			'font-mono text-mono-md text-on-surface-container'
+		]}
 	>
 		{#each options as { value, label, icon: Icon } (value)}
-			<SelectItem {value} {label} class="data-highlighted:bg-surface-container-high">
+			<SelectItem
+				{value}
+				{label}
+				class="data-highlighted:bg-surface-container-high"
+			>
 				{#if Icon}
 					<SelectItemIcon><Icon class="size-4" /></SelectItemIcon>
 				{/if}

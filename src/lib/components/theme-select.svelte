@@ -25,7 +25,12 @@
 >
 	{#snippet trigger()}
 		<Sun class="hidden in-data-[color-scheme=light]:block" />
-		<Moon class="in-data-[color-scheme=light]:hidden in-data-[color-scheme=system]:hidden" />
+		<Moon
+			class={[
+				'in-data-[color-scheme=light]:hidden',
+				'in-data-[color-scheme=system]:hidden'
+			]}
+		/>
 		<Computer class="hidden in-data-[color-scheme=system]:block" />
 	{/snippet}
 </Select>

@@ -12,8 +12,16 @@ export default defineConfig({
 	checks: { 'missing-translation': 'error' },
 	extract: {
 		templates: [
-			{ template: "{m['{key}']({args})}", kinds: ['svelte-text'], imports: [messagesImport] },
-			{ template: "m['{key}']({args})", kinds: ['js-string', 'js-template'], imports: [messagesImport] }
+			{
+				template: "{m['{key}']({args})}",
+				kinds: ['svelte-text'],
+				imports: [messagesImport]
+			},
+			{
+				template: "m['{key}']({args})",
+				kinds: ['js-string', 'js-template'],
+				imports: [messagesImport]
+			}
 		]
 	}
 });

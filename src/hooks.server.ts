@@ -8,7 +8,9 @@ export const handle: Handle = ({ event, resolve }) =>
 			{ ...event, request },
 			{
 				transformPageChunk: ({ html }) =>
-					html.replace('%lang%', locale).replace('%dir%', getTextDirection(locale))
+					html
+						.replace('%lang%', locale)
+						.replace('%dir%', getTextDirection(locale))
 			}
 		)
 	);
