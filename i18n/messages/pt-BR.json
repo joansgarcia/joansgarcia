@@ -4,8 +4,12 @@
 	"home_docs_before": "Acesse",
 	"home_docs_after": "para ler a documentação",
 	"home_action": "Clique aqui",
+	"nav_home": "início",
+	"nav_social": "Redes sociais",
+	"nav_language": "Idioma",
 	"nav_theme": "Tema",
 	"theme_light": "Claro",
 	"theme_dark": "Escuro",
-	"theme_system": "Sistema"
+	"theme_system": "Sistema",
+	"social_email": "E-mail"
 }
