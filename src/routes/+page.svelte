@@ -1,5 +1,10 @@
 <script lang="ts">
-	import { AboutSection, ProjectsSection } from '#lib';
+	import {
+		AboutSection,
+		ExperienceSection,
+		ProjectsSection,
+		PublicationsSection
+	} from '#lib';
 </script>
 
 <svelte:head>
@@ -9,4 +14,6 @@
 <div class="flex flex-col gap-section">
 	<AboutSection />
 	<ProjectsSection />
+	<ExperienceSection />
+	<PublicationsSection />
 </div>

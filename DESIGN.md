@@ -171,6 +171,7 @@ Tokens below describe the default dark theme. In light mode, swap each `colors.d
 - **Buttons:** `button-primary` is the solid red action. `button-icon` is a square, icon-only control for utilities such as the theme toggle, and needs an accessible label. `button-with-icon` pairs a leading icon with a label.
 - **Cards:** `card-elevated` is a static container. `card-interactive` is fully clickable, and its content goes from `70%` to `100%` opacity on hover. `card-action` contains its own buttons or links, so only those controls react to hover.
 - **Chips:** `chip-stack` is a static stack label. `chip-action` is clickable, `chip-with-icon` adds a leading icon to a stack label, and `chip-status` is the yellow `updated` tag. `chip-wip` is the red-tinted tag for work in progress, with a `primary` border.
+- **Timeline:** Dated entries on a `1px` `outline` line, each marked with a square in `primary`. The date sits above the title in uppercase `mono-sm`, and linked names in the title use a red underline.
 
 ```yaml
 components:

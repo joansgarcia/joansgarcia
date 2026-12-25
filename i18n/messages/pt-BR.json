@@ -22,5 +22,15 @@
 	"project_github": "{name} no GitHub",
 	"status_updated": "Atualizado",
 	"status_wip": "WIP",
-	"project_trace": "Motor self-hosted de rastreamento de erros em um único binário: captura, agrupa e diagnostica em tempo real."
+	"project_trace": "Motor self-hosted de rastreamento de erros em um único binário: captura, agrupa e diagnostica em tempo real.",
+	"experience_title": "Experiência",
+	"experience_present": "Presente",
+	"experience_current_role": "Mid Software Developer",
+	"experience_current_description_before": "Comecei do zero o fluxo de compra de uma plataforma web de pedidos que hoje é um aplicativo chamado",
+	"experience_current_description_middle": ", tomei a iniciativa de levar",
+	"experience_current_description_after": "para o Nuxt e impulsionei e liderei a mudança dos apps Android para Kotlin e Jetpack Compose. O resultado, conquistado em equipe: apps mais rápidos, muito menos crashes e usuários que notaram a mudança. Hoje sou responsável técnico pelos principais apps da empresa e também contribuo ativamente para o desenvolvimento dos outros produtos.",
+	"publications_title": "Publicações",
+	"publications_read_more": "Ler mais",
+	"publications_empty": "Em breve.",
+	"footer_updated": "Última atualização:"
 }

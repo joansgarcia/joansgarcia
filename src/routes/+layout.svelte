@@ -1,7 +1,7 @@
 <script lang="ts">
 	import './layout.css';
 	import { Preferences } from '@ui-sdk/svelte/preferences';
-	import { colorScheme, favicon, SiteHeader } from '#lib';
+	import { colorScheme, favicon, SiteFooter, SiteHeader } from '#lib';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
@@ -17,5 +17,6 @@
 		<main class="py-section">
 			{@render children()}
 		</main>
+		<SiteFooter />
 	</div>
 </Preferences>
