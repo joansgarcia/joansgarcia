@@ -1,0 +1,18 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"printWidth": 80,
+	"tabWidth": 2,
+	"useTabs": true,
+	"singleQuote": true,
+	"trailingComma": "none",
+	"sortPackageJson": false,
+	"svelte": true,
+	"ignorePatterns": [
+		"pnpm-lock.yaml",
+		"src/lib/paraglide/**",
+		"src/lib/icons/**",
+		"static/**",
+		".claude/**",
+		"**/*.md"
+	]
+}

@@ -12,7 +12,10 @@
 <div
 	role="group"
 	aria-label={m.nav_language()}
-	class="flex h-10 items-stretch gap-1 rounded-sm border border-outline bg-surface-container p-1"
+	class={[
+		'flex h-10 items-stretch gap-1',
+		'rounded-sm border border-outline bg-surface-container p-1'
+	]}
 >
 	{#each localeOptions as { locale, code, name } (locale)}
 		<button
@@ -21,7 +24,14 @@
 			aria-label="{code}, {name}"
 			aria-pressed={locale === getLocale()}
 			onclick={() => setLocale(locale)}
-			class="flex cursor-pointer items-center rounded-sm px-2 font-mono text-mono-sm transition not-aria-pressed:text-interactive focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary aria-pressed:bg-primary aria-pressed:text-on-primary motion-reduce:transition-none"
+			class={[
+				'flex cursor-pointer items-center rounded-sm px-2',
+				'font-mono text-mono-sm transition not-aria-pressed:text-interactive',
+				'focus-visible:outline-2 focus-visible:outline-offset-2',
+				'focus-visible:outline-primary',
+				'aria-pressed:bg-primary aria-pressed:text-on-primary',
+				'motion-reduce:transition-none'
+			]}
 		>
 			{code}
 		</button>
