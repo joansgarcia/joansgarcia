@@ -1,8 +1,8 @@
 <script lang="ts">
 	import ProjectCard from '#lib/components/project-card.svelte';
+	import { projects } from '#lib/content/projects.js';
 	import ArrowRight from '#lib/icons/arrow-right.svelte';
 	import { m } from '#lib/paraglide/messages.js';
-	import { portfolio } from '#lib/projects/portfolio.js';
 
 	const MORE_PROJECTS_URL = 'https://github.com/joansgarcia?tab=repositories';
 </script>
@@ -26,7 +26,7 @@
 		</a>
 	</div>
 	<ul class="mt-4 grid gap-4 md:grid-cols-2">
-		{#each portfolio as project (project.githubPath)}
+		{#each projects as project (project.githubUrl)}
 			<li><ProjectCard {project} /></li>
 		{/each}
 	</ul>

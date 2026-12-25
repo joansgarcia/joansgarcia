@@ -22,5 +22,15 @@
 	"project_github": "{name} on GitHub",
 	"status_updated": "Updated",
 	"status_wip": "WIP",
-	"project_trace": "Self-hosted, single-binary error-tracking engine for real-time capture, grouping and diagnostics."
+	"project_trace": "Self-hosted, single-binary error-tracking engine for real-time capture, grouping and diagnostics.",
+	"experience_title": "Experience",
+	"experience_present": "Present",
+	"experience_current_role": "Mid Software Developer",
+	"experience_current_description_before": "I built from scratch the checkout flow of a web ordering platform that is now an app called",
+	"experience_current_description_middle": ", took the initiative to bring",
+	"experience_current_description_after": "to Nuxt, and drove and led the move of the Android apps to Kotlin and Jetpack Compose. The result, achieved as a team: faster apps, far fewer crashes and users who noticed the change. Today I'm technically responsible for the company's core apps and also contribute actively to the development of the other products.",
+	"publications_title": "Publications",
+	"publications_read_more": "Read more",
+	"publications_empty": "Coming soon.",
+	"footer_updated": "Last updated:"
 }
