@@ -2,6 +2,7 @@
 	import Card from '#lib/components/ui/card.svelte';
 	import Chip from '#lib/components/ui/chip.svelte';
 	import type { Project } from '#lib/content/projects.js';
+	import { technologyIcons } from '#lib/content/technologies.js';
 	import ArrowUpRight from '#lib/icons/arrow-up-right.svelte';
 	import Folder from '#lib/icons/folder.svelte';
 	import Github from '#lib/icons/github.svelte';
@@ -47,7 +48,10 @@
 	{#if project.stack.length > 0}
 		<ul class="mt-auto flex flex-wrap gap-1 pt-1">
 			{#each project.stack as technology (technology)}
-				<li class="flex"><Chip>{technology}</Chip></li>
+				{const TechnologyIcon = $derived(technologyIcons[technology])}
+				<li class="flex">
+					<Chip><TechnologyIcon aria-hidden="true" />{technology}</Chip>
+				</li>
 			{/each}
 		</ul>
 	{/if}

@@ -3,7 +3,7 @@
 
 	const baseClass = [
 		'inline-flex shrink-0 items-center gap-1 rounded-sm border px-2 py-1',
-		'font-mono tabular-nums [&_svg]:size-3 [&_svg]:shrink-0'
+		'font-mono tabular-nums [&_svg]:h-3 [&_svg]:w-auto [&_svg]:shrink-0'
 	];
 
 	const variantClasses = {
