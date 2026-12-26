@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { profile } from '#lib/content/profile.js';
 	import { m } from '#lib/paraglide/messages.js';
 
 	const linkClass = [
@@ -8,27 +9,20 @@
 	];
 </script>
 
-<section aria-labelledby="about-title">
-	<h1 id="about-title" class="sr-only">{m.about_title()}</h1>
+<section aria-label={m.about_title()}>
 	<div class="flex max-w-2xl flex-col gap-4 text-body-lg">
-		<p>
+		<h1>
 			{m.about_intro()}
-			<a
-				href="https://www.linkedin.com/in/joansgarcia/"
-				class={['font-semibold', linkClass]}
-			>
-				Joan Sebastian Garcia
+			<a href={profile.links.linkedin} class={['font-semibold', linkClass]}>
+				{profile.name}
 			</a>{m.about_role()}
 			<strong class="font-semibold">
 				{m.about_location()}
 			</strong>{m.about_experience()}
-		</p>
+		</h1>
 		<p class="text-on-surface-variant">
 			{m.about_passion_before()}
-			<a
-				href="https://github.com/joansgarcia"
-				class={['text-on-surface', linkClass]}
-			>
+			<a href={profile.links.github} class={['text-on-surface', linkClass]}>
 				{m.about_passion()}
 			</a>{m.about_passion_after()}
 		</p>

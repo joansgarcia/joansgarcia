@@ -1,5 +1,9 @@
 {
 	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"seo_title": "Joan Sebastian Garcia | Desarrollador de software en Colombia",
+	"seo_description": "Portafolio de Joan Sebastian Garcia, desarrollador de software de Colombia con más de 3 años de experiencia en web y Android. Proyectos, experiencia y código abierto.",
+	"seo_job_title": "Desarrollador de software",
+	"seo_image_alt": "Joan Sebastian Garcia, desarrollador de software en Colombia",
 	"nav_home": "inicio",
 	"nav_social": "Redes sociales",
 	"nav_language": "Idioma",

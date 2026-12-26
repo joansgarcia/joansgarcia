@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Button from '#lib/components/ui/button.svelte';
+	import { profile } from '#lib/content/profile.js';
 	import Github from '#lib/icons/github.svelte';
 	import Linkedin from '#lib/icons/linkedin.svelte';
 	import X from '#lib/icons/x.svelte';
@@ -7,12 +8,12 @@
 
 	const links = [
 		{
-			href: 'https://www.linkedin.com/in/joansgarcia/',
+			href: profile.links.linkedin,
 			label: 'LinkedIn',
 			icon: Linkedin
 		},
-		{ href: 'https://x.com/__joansgarcia', label: 'X', icon: X },
-		{ href: 'https://github.com/joansgarcia', label: 'GitHub', icon: Github }
+		{ href: profile.links.x, label: 'X', icon: X },
+		{ href: profile.links.github, label: 'GitHub', icon: Github }
 	];
 </script>
 

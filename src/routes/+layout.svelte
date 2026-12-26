@@ -1,7 +1,6 @@
 <script lang="ts">
 	import './layout.css';
 	import { Preferences } from '@ui-sdk/svelte/preferences';
-	import favicon from '#lib/assets/favicon.svg';
 	import { colorScheme } from '#lib/color-scheme.js';
 	import SiteFooter from '#lib/components/site-footer.svelte';
 	import SiteHeader from '#lib/components/site-header.svelte';
@@ -11,7 +10,8 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href={favicon} />
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 </svelte:head>
 
 <Preferences preferences={[colorScheme]}>
