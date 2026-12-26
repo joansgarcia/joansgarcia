@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Card from '#lib/components/card.svelte';
-	import Chip from '#lib/components/chip.svelte';
+	import Card from '#lib/components/ui/card.svelte';
+	import Chip from '#lib/components/ui/chip.svelte';
 	import type { Project } from '#lib/content/projects.js';
 	import ArrowUpRight from '#lib/icons/arrow-up-right.svelte';
 	import Folder from '#lib/icons/folder.svelte';

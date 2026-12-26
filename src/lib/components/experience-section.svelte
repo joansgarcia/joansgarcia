@@ -1,6 +1,6 @@
 <script lang="ts">
-	import TimelineItem from '#lib/components/timeline-item.svelte';
-	import Timeline from '#lib/components/timeline.svelte';
+	import TimelineItem from '#lib/components/ui/timeline-item.svelte';
+	import Timeline from '#lib/components/ui/timeline.svelte';
 	import { experiences } from '#lib/content/experiences.js';
 	import ArrowUpRight from '#lib/icons/arrow-up-right.svelte';
 	import { m } from '#lib/paraglide/messages.js';

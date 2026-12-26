@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Card from '#lib/components/card.svelte';
-	import Chip from '#lib/components/chip.svelte';
+	import Card from '#lib/components/ui/card.svelte';
+	import Chip from '#lib/components/ui/chip.svelte';
 	import type { Publication } from '#lib/content/publications.js';
 	import { formatDate } from '#lib/format-date.js';
 	import ArrowRight from '#lib/icons/arrow-right.svelte';

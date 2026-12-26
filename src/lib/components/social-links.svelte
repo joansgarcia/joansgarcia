@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Button from '#lib/components/button.svelte';
+	import Button from '#lib/components/ui/button.svelte';
 	import Github from '#lib/icons/github.svelte';
 	import Linkedin from '#lib/icons/linkedin.svelte';
 	import X from '#lib/icons/x.svelte';
