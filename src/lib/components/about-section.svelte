@@ -17,7 +17,7 @@
 				href="https://www.linkedin.com/in/joansgarcia/"
 				class={['font-semibold', linkClass]}
 			>
-				Joan Garcia
+				Joan Sebastian Garcia
 			</a>{m.about_role()}
 			<strong class="font-semibold">
 				{m.about_location()}
