@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-	<title>JSG</title>
+	<title>JG</title>
 	<rect width="32" height="32" rx="2" fill="#da291c" />
-	<path
-		fill="#fff"
-		d="M7 6h3v20H2v-6h3v3h2zM12 6h8v3h-5v5.5h5V26h-8v-3h5v-5.5h-5zM22 6h8v3h-5v14h2v-5h-1v-3h4v11h-8z"
-	/>
+	<path fill="#fff" d="M12 8h3v16H7v-6h3v3h2zM17 8h8v3h-5v10h2v-3h-1v-3h4v9h-8z" />
 </svg>
