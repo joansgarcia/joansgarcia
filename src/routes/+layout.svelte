@@ -1,7 +1,10 @@
 <script lang="ts">
 	import './layout.css';
 	import { Preferences } from '@ui-sdk/svelte/preferences';
-	import { colorScheme, favicon, SiteFooter, SiteHeader } from '#lib';
+	import favicon from '#lib/assets/favicon.svg';
+	import { colorScheme } from '#lib/color-scheme.js';
+	import SiteFooter from '#lib/components/site-footer.svelte';
+	import SiteHeader from '#lib/components/site-header.svelte';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();

@@ -1,10 +1,8 @@
 <script lang="ts">
-	import {
-		AboutSection,
-		ExperienceSection,
-		ProjectsSection,
-		PublicationsSection
-	} from '#lib';
+	import AboutSection from '#lib/components/about-section.svelte';
+	import ExperienceSection from '#lib/components/experience-section.svelte';
+	import ProjectsSection from '#lib/components/projects-section.svelte';
+	import PublicationsSection from '#lib/components/publications-section.svelte';
 </script>
 
 <svelte:head>
