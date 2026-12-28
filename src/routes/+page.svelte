@@ -4,6 +4,9 @@
 	import ProjectsSection from '#lib/components/projects-section.svelte';
 	import PublicationsSection from '#lib/components/publications-section.svelte';
 	import Seo from '#lib/components/seo.svelte';
+	import type { PageProps } from './$types';
+
+	let { data }: PageProps = $props();
 </script>
 
 <Seo />
@@ -12,5 +15,5 @@
 	<AboutSection />
 	<ProjectsSection />
 	<ExperienceSection />
-	<PublicationsSection />
+	<PublicationsSection publications={data.publications} />
 </div>

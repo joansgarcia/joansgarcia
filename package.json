@@ -28,6 +28,7 @@
 		"@tailwindcss/vite": "^4.3.5",
 		"@x18n/cli": "^0.3.2",
 		"@x18n/core": "^0.3.2",
+		"mdsvex": "^1.2.0",
 		"oxfmt": "^0.84.0",
 		"oxlint": "^1.99.0",
 		"svelte": "^5.57.3",

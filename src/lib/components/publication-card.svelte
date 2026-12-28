@@ -1,10 +1,11 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import Card from '#lib/components/ui/card.svelte';
 	import Chip from '#lib/components/ui/chip.svelte';
-	import type { Publication } from '#lib/content/publications.js';
 	import { formatDate } from '#lib/format-date.js';
 	import ArrowRight from '#lib/icons/arrow-right.svelte';
 	import { m } from '#lib/paraglide/messages.js';
+	import type { Publication } from '#lib/server/publications.js';
 
 	const interactiveClass = [
 		'text-on-surface/70 transition motion-reduce:transition-none',
@@ -17,7 +18,8 @@
 <Card class="group relative flex flex-col gap-3">
 	<h3 class="text-title-md wrap-break-word">
 		<a
-			href={publication.url}
+			href={resolve('/blog/[slug]', { slug: publication.slug })}
+			lang={publication.locale}
 			class={[
 				'no-underline outline-none after:absolute after:inset-0',
 				'focus-visible:after:outline-2 focus-visible:after:outline-offset-2',
@@ -25,14 +27,17 @@
 				interactiveClass
 			]}
 		>
-			{publication.title()}
+			{publication.title}
 		</a>
 	</h3>
-	<p class="text-body-md text-on-surface-variant">
-		{publication.description()}
+	<p lang={publication.locale} class="text-body-md text-on-surface-variant">
+		{publication.description}
 	</p>
 	<div class="flex flex-wrap items-center gap-2 font-mono text-mono-sm">
-		<Chip>{publication.topic()}</Chip>
+		<Chip lang={publication.locale}>{publication.topic}</Chip>
+		{#if publication.draft}
+			<Chip variant="wip">{m.status_wip()}</Chip>
+		{/if}
 		<time
 			datetime={publication.date}
 			class="text-on-surface-variant tabular-nums"
