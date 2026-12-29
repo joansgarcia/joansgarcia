@@ -1,7 +1,7 @@
 ---
 title: "Judgment can't be delegated: how I build software with AI agents"
 description: 'How I maintain and start projects, what code standards I follow, and why I chose this methodology over others.'
-topics: ['Claude Code', 'Agent Skills', 'Methodology', 'Software Lifecycle', 'Implementation']
+topics: ['Claude Code', 'Agent Skills', 'Methodology', 'Software Lifecycle']
 date: 2026-12-25
 ---
 

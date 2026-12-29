@@ -1,7 +1,7 @@
 ---
 title: 'Critério não se delega: como desenvolvo software com agentes de IA'
 description: 'Como mantenho e inicio projetos, quais padrões de código sigo e por que escolhi esta metodologia e não outra.'
-topics: ['Claude Code', 'Agent Skills', 'Methodology', 'Software Lifecycle', 'Implementation']
+topics: ['Claude Code', 'Agent Skills', 'Methodology', 'Software Lifecycle']
 date: 2026-12-25
 ---
 
