@@ -1,7 +1,7 @@
 ---
-title: 'Desenvolvendo com Claude Code'
+title: 'Critério não se delega: como desenvolvo software com agentes de IA'
 description: 'Como mantenho e inicio projetos, quais padrões de código sigo e por que escolhi esta metodologia e não outra.'
-topic: 'Claude Code'
+topics: ['Claude Code', 'Agent Skills', 'Methodology', 'Software Lifecycle', 'Implementation']
 date: 2026-12-25
 ---
 
@@ -9,7 +9,7 @@ date: 2026-12-25
 
 O medo de que a IA acabe com a nossa profissão costuma esconder outra coisa: a resistência a mudar de hábito. A comunidade está dividida entre quem vê o fim de uma opção de carreira e quem tenta se acomodar ao novo ritmo. Eu escolhi me adaptar, e este texto conta como estou fazendo isso.
 
-Durante um tempo me agarrei ao orgulho de "escrever código de verdade", até lembrar que programar nunca foi memorizar sintaxe. Passamos anos pulando entre [GitHub](https://github.com), [StackOverflow](https://stackoverflow.com) e [Sourcegraph](https://sourcegraph.com) para montar peças que não tínhamos na cabeça. Agora essa referência chega na hora.
+Durante um tempo me agarrei ao orgulho de "escrever código de verdade", até lembrar que programar nunca foi memorizar sintaxe. Passamos anos pulando entre [GitHub](https://github.com), [StackOverflow](https://stackoverflow.com) e [Sourcegraph](https://sourcegraph.com/search) para montar peças que não tínhamos na cabeça. Agora essa referência chega na hora.
 
 O risco real está em soltar o volante. Os agentes são excelentes em dar razão a você; se o repo não tem padrões, paradigmas ou uma arquitetura clara, eles repetem a bagunça até torná-la incontrolável. Em projetos para clientes, delegar às cegas é um erro. Passamos do chat no navegador para o terminal e depois para o editor. Custei a tirar essa venda, mas o ofício só mudou de velocidade. Não é preciso correr atrás de cada lançamento semanal: escolha um caminho, suas ferramentas e um fluxo que você consiga sustentar.
 

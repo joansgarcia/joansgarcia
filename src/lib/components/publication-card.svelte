@@ -34,7 +34,9 @@
 		{publication.description}
 	</p>
 	<div class="flex flex-wrap items-center gap-2 font-mono text-mono-sm">
-		<Chip lang={publication.locale}>{publication.topic}</Chip>
+		{#each publication.topics as topic (topic)}
+			<Chip lang={publication.locale}>{topic}</Chip>
+		{/each}
 		{#if publication.draft}
 			<Chip variant="wip">{m.status_wip()}</Chip>
 		{/if}

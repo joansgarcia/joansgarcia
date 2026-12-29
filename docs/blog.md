@@ -19,13 +19,13 @@ A reader whose language is missing gets the `es` version with a notice. Use the 
 ---
 title: 'Título del post'
 description: 'Una o dos frases. Se usa en la tarjeta, el SEO y las redes.'
-topic: 'Claude Code'
+topics: ['Claude Code', 'Testing']
 date: 2026-12-25
 draft: true
 ---
 ```
 
-All fields are required except `draft`. A missing or invalid field fails the build. Quote any text that contains `: `.
+All fields are required except `draft`. `topics` is a list with at least one entry. A missing or invalid field fails the build. Quote any text that contains `: `.
 
 Drafts show up in `pnpm dev` only. Remove `draft` to publish. The post then appears on the home page and in the sitemap.
 

@@ -1,7 +1,7 @@
 ---
-title: 'Desarrollando con Claude Code'
+title: 'El criterio no se delega: cómo desarrollo software con agentes de IA'
 description: 'Cómo mantengo e inicio proyectos, qué estándares de código sigo y por qué elegí esta metodología y no otra.'
-topic: 'Claude Code'
+topics: ['Claude Code', 'Agent Skills', 'Methodology', 'Software Lifecycle', 'Implementation']
 date: 2026-12-25
 ---
 
